@@ -1,9 +1,28 @@
-# EEG–fMRI cognitive control: analysis code
-Research code for the supraliminal and strongly masked Go/No-Go study. 
+# Spatiotemporal Neural Dynamics of Conscious and Unconscious Cognitive Control Revealed by Simultaneous EEG-fMRI Recordings
 
-## Running
-Launch MATLAB or R from the repository root. Run MATLAB scripts using the Editor or `run` only if the current directory remains the repository root (MATLAB `run` can change directories; alternatively use `addpath` then invoke the script by name). For R use `Rscript 01_behaviour/plot_accuracy.R` and analogous paths. See each directory README. Outputs are local and ignored by Git.
+## Overview
 
-## Software
-MATLAB with Statistics and Machine Learning Toolbox; modern graphics functions require a recent release (R2020a or later recommended, not tested). SPM12 (original batch metadata revision 7771) for historical fMRI models. R: afex, writexl, tidyverse, ggplot2, viridis, rstatix; plotting uses linewidth (ggplot2 >=3.4). Original ERP analysis targeted R 3.6.3; compatible package versions must be selected separately. No Python source was supplied. No exact environment lockfile was available.
+This repository contains the analysis scripts accompanying the manuscript entitled *"Spatiotemporal Neural Dynamics of Conscious and Unconscious Cognitive Control Revealed by Simultaneous EEG-fMRI Recordings"*.
 
+The study investigates the spatiotemporal neural dynamics of cognitive control under supraliminal and subliminal masking conditions using a Go/No-Go paradigm and simultaneous EEG-fMRI recordings.
+
+## Repository structure
+
+- `01_behaviour/` — Behavioural performance, reaction times, d-prime and two-choice discrimination analyses.
+- `02_erp/` — Event-related potential analyses and statistical evaluation.
+- `03_time_frequency/` — Time–frequency analyses, statistical evaluation and visualisation.
+- `04_eeg_fmri/` — EEG-informed fMRI analyses.
+
+## Data availability
+
+Research data are not included in this repository due to ethical and data protection considerations. Information regarding data access is available through the associated Open Science Framework (OSF) repository:
+
+https://osf.io/7xvhe/
+
+## Software requirements
+
+The analysis scripts were developed using MATLAB and R. Additional software requirements and execution instructions are provided in the README files within the respective analysis directories.
+
+## Citation
+
+If you use the scripts provided in this repository, please cite the associated manuscript. Full bibliographic information will be provided upon publication.
