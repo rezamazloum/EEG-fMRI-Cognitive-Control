@@ -1,0 +1,15 @@
+data/*
+!data/README.md
+outputs/
+*.mat
+*.nii
+*.nii.gz
+*.vmrk
+*.vhdr
+*.eeg
+*.asv
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.DS_Store
